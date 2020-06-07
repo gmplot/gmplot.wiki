@@ -1,4 +1,6 @@
 ### class gmplot.GoogleMapPlotter(center_lat, center_lng, zoom, map_type='', apikey='', \*\*kwargs)
+Plotter that draws on a Google Map.
+
 
 * **Parameters**
 
