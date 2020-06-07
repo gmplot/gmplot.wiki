@@ -29,4 +29,4 @@ gmap.draw("map.html")
 
 
 
-![image](./_build/GoogleMapPlotter.ground_overlay.png)
+![image](./GoogleMapPlotter.ground_overlay.png)
