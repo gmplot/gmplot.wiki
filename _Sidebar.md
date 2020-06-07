@@ -1,7 +1,5 @@
 * **[[Home]]**
 * **[[GoogleMapPlotter]]**
-    * **[[from_geocode|GoogleMapPlotter.from_geocode]]**
-    * **[[geocode|GoogleMapPlotter.geocode]]**
     * **[[directions|GoogleMapPlotter.directions]]**
     * **[[scatter|GoogleMapPlotter.scatter]]**
     * **[[heatmap|GoogleMapPlotter.heatmap]]**
