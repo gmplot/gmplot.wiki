@@ -1,7 +1,7 @@
 #### GoogleMapPlotter.ground_overlay(url, bounds, opacity=1.0)
 Overlay an image from a given URL onto the map.
 
-For more info, see [Google Maps](https://developers.google.com/maps/documentation/javascript/groundoverlays#introduction).
+For more info, see [Google Maps](https://developers.google.com/maps/documentation/javascript/groundoverlays).
 
 
 * **Parameters**
