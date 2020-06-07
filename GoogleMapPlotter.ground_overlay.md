@@ -18,7 +18,7 @@ For more info, see [Google Maps](https://developers.google.com/maps/documentatio
 
 Usage:
 
-```python
+```
 import gmplot
 apikey = '' # (your API key here)
 gmap = gmplot.GoogleMapPlotter(37.766956, -122.438481, 12, apikey=apikey)
@@ -29,4 +29,4 @@ gmap.draw("map.html")
 
 
 
-![image](\./GoogleMapPlotter.ground_overlay.png)
+![image](./GoogleMapPlotter.ground_overlay.png)
