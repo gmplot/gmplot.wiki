@@ -1,4 +1,7 @@
-#### GoogleMapPlotter.ground_overlay(url, bounds, opacity=1.0)
+GoogleMapPlotter.**ground_overlay**(_url, bounds, opacity=1.0_)
+
+---
+
 Overlay an image from a given URL onto the map.
 
 For more info, see [Google Maps](https://developers.google.com/maps/documentation/javascript/groundoverlays).
@@ -29,4 +32,4 @@ gmap.draw("map.html")
 
 
 
-![image](./GoogleMapPlotter.ground_overlay.png)
+![image](\GoogleMapPlotter.ground_overlay.png)
