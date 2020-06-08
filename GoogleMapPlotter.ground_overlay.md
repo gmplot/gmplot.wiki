@@ -1,7 +1,4 @@
-GoogleMapPlotter.**ground_overlay**(_url, bounds, opacity=1.0_)
-
----
-
+#### GoogleMapPlotter.ground_overlay(url, bounds, opacity=1.0)
 Overlay an image from a given URL onto the map.
 
 For more info, see [Google Maps](https://developers.google.com/maps/documentation/javascript/groundoverlays).
@@ -21,7 +18,7 @@ For more info, see [Google Maps](https://developers.google.com/maps/documentatio
 
 Usage:
 
-```python
+```
 import gmplot
 apikey = '' # (your API key here)
 gmap = gmplot.GoogleMapPlotter(37.766956, -122.438481, 12, apikey=apikey)
