@@ -1,4 +1,7 @@
-#### GoogleMapPlotter.directions(origin, destination, \*\*kwargs)
+GoogleMapPlotter.**directions**(_origin, destination, \*\*kwargs_)
+
+---
+
 Display directions from an origin to a destination.
 
 

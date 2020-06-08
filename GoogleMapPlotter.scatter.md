@@ -1,4 +1,7 @@
-#### GoogleMapPlotter.scatter(lats, lngs, color=None, size=None, marker=True, c=None, s=None, symbol='o', \*\*kwargs)
+GoogleMapPlotter.**scatter**(_lats, lngs, color=None, size=None, marker=True, c=None, s=None, symbol='o', \*\*kwargs_)
+
+---
+
 Plot a collection of points on the map.
 
 

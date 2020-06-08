@@ -1,4 +1,7 @@
-#### GoogleMapPlotter.draw(file)
+GoogleMapPlotter.**draw**(_file_)
+
+---
+
 Create the HTML file (which includes one Google Map and all elements to be rendered).
 
 

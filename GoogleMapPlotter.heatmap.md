@@ -1,4 +1,7 @@
-#### GoogleMapPlotter.heatmap(lats, lngs, threshold=None, radius=10, gradient=None, opacity=0.6, maxIntensity=1, dissipating=True, precision=6, weights=None)
+GoogleMapPlotter.**heatmap**(_lats, lngs, threshold=None, radius=10, gradient=None, opacity=0.6, maxIntensity=1, dissipating=True, precision=6, weights=None_)
+
+---
+
 Plot a heatmap.
 
 
