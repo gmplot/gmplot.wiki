@@ -4,20 +4,46 @@ GoogleMapPlotter.**directions**(_origin, destination, \*\*kwargs_)
 
 Display directions from an origin to a destination.
 
+Requires [Directions API](https://console.cloud.google.com/marketplace/details/google/directions-backend.googleapis.com).
+
 
 * **Parameters**
 
     
-    * **origin** – Origin, as a latitude/longitude tuple.
+    * **origin** (*(**float**, **float**)*) – Origin, in latitude/longitude.
 
 
-    * **destination** – Destination, as a latitude/longitude tuple.
+    * **destination** (*(**float**, **float**)*) – Destination, in latitude/longitude.
 
 
-    * **travel_mode** – (optional) Travel mode, as an uppercase string. Defaults to ‘DRIVING’.
+* **Optional Parameters**
+
+    
+    * **travel_mode** (*str*) – [Travel mode](https://developers.google.com/maps/documentation/javascript/directions#TravelModes). Defaults to ‘DRIVING’.
 
 
-    * **waypoints** – (optional) Waypoints, as a list of latitude/longitude tuples.
+    * **waypoints** (*list of (**float**, **float**)*) – Waypoints to pass through.
 
 
-More info: [https://developers.google.com/maps/documentation/javascript/directions](https://developers.google.com/maps/documentation/javascript/directions)
+Usage:
+
+```python
+import gmplot
+apikey = '' # (your API key here)
+gmap = gmplot.GoogleMapPlotter(37.766956, -122.438481, 13, apikey=apikey)
+
+gmap.directions(
+    (37.799001, -122.442692),
+    (37.832183, -122.477914),
+    waypoints=[
+        (37.801036, -122.434586),
+        (37.805461, -122.437262)
+    ]
+)
+
+gmap.draw('map.html')
+```
+
+
+
+![image](./GoogleMapPlotter.directions.png)

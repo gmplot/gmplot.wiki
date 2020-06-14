@@ -1,4 +1,4 @@
-_class_ gmplot.**GoogleMapPlotter**(_center_lat, center_lng, zoom, map_type='', apikey='', \*\*kwargs_)
+_class_ gmplot.**GoogleMapPlotter**(_lat, lng, zoom, map_type='', apikey='', \*\*kwargs_)
 
 ---
 
@@ -8,38 +8,79 @@ Plotter that draws on a Google Map.
 * **Parameters**
 
     
-    * **center_lat** – Latitude of the center of the map.
+    * **lat** (*float*) – Latitude of the center of the map.
 
 
-    * **center_lng** – Longitude of the center of the map.
+    * **lng** (*float*) – Longitude of the center of the map.
 
 
-    * **zoom** – Zoom level, where 0 is fully zoomed out. More info:
-    [https://developers.google.com/maps/documentation/javascript/tutorial#zoom-levels](https://developers.google.com/maps/documentation/javascript/tutorial#zoom-levels)
+    * **zoom** (*int*) – [Zoom level](https://developers.google.com/maps/documentation/javascript/tutorial#zoom-levels), where 0 is fully zoomed out.
 
 
-    * **map_type** – (optional) Map type, as documented here:
-    [https://developers.google.com/maps/documentation/javascript/maptypes](https://developers.google.com/maps/documentation/javascript/maptypes)
+* **Optional Parameters**
+
+    
+    * **map_type** (*str*) – [Map type](https://developers.google.com/maps/documentation/javascript/maptypes).
 
 
-    * **apikey** – (optional) Google Maps API key.
+    * **apikey** (*str*) – Google Maps [API key](https://developers.google.com/maps/documentation/javascript/get-api-key).
 
 
-    * **title** – (optional) Title of the HTML file.
+    * **title** (*str*) – Title of the HTML file (as it appears in the browser tab).
 
 
-    * **map_styles** – (optional) Map styles, as documented here:
-    [https://developers.google.com/maps/documentation/javascript/style-reference](https://developers.google.com/maps/documentation/javascript/style-reference)
+    * **map_styles** (*list of dicts*) – [Map styles](https://developers.google.com/maps/documentation/javascript/style-reference). Requires [Maps JavaScript API](https://console.cloud.google.com/marketplace/details/google/maps-backend.googleapis.com).
 
 
-    * **tilt** – (optional) Tilt of the map upon zooming in:
-    [https://developers.google.com/maps/documentation/javascript/reference/map#MapOptions.tilt](https://developers.google.com/maps/documentation/javascript/reference/map#MapOptions.tilt)
+    * **tilt** (*int*) – [Tilt](https://developers.google.com/maps/documentation/javascript/reference/map#MapOptions.tilt) of the map upon zooming in.
 
 
-    * **scale_control** – (optional) Whether or not to display the Scale control:
-    [https://developers.google.com/maps/documentation/javascript/reference/map#MapOptions.scaleControl](https://developers.google.com/maps/documentation/javascript/reference/map#MapOptions.scaleControl)
+    * **scale_control** (*bool*) – Whether or not to display the [scale control](https://developers.google.com/maps/documentation/javascript/reference/map#MapOptions.scaleControl). Defaults to False.
 
 
-    * **fit_bounds** – (optional) Fit the map to contain the given bounds,
-    as a dict of the form {‘north’:, ‘south’:, ‘east’:, ‘west’:}:
-    [https://developers.google.com/maps/documentation/javascript/reference/map#Map.fitBounds](https://developers.google.com/maps/documentation/javascript/reference/map#Map.fitBounds)
+    * **fit_bounds** (*dict*) – Fit the map to contain the given bounds, as a dict of the form
+    `{'north':, 'south':, 'east':, 'west':}`.
+
+
+Usage:
+
+```python
+import gmplot
+apikey = '' # (your API key here)
+gmap = gmplot.GoogleMapPlotter(37.7670, -122.4385, 13, apikey=apikey, map_type='hybrid')
+gmap.draw("map.html")
+```
+
+
+
+![image](./GoogleMapPlotter.png)
+
+Further customization and [styling](https://developers.google.com/maps/documentation/javascript/styling):
+
+```python
+import gmplot
+
+apikey = '' # (your API key here)
+bounds = {'north': 37.967, 'south': 37.567, 'east': -122.238, 'west': -122.638}
+map_styles = [
+    {
+        'featureType': 'all',
+        'stylers': [
+            {'saturation': -80},
+            {'lightness': 30},
+        ]
+    }
+]
+
+gmplot.GoogleMapPlotter(
+    37.766956, -122.438481, 13,
+    apikey=apikey,
+    map_styles=map_styles,
+    scale_control=True,
+    fit_bounds=bounds
+).draw("map.html")
+```
+
+
+
+![image](./GoogleMapPlotter_Styled.png)
