@@ -2,6 +2,7 @@
 * **[[GoogleMapPlotter]]**
     * **[[from_geocode|GoogleMapPlotter.from_geocode]]**
     * **[[geocode|GoogleMapPlotter.geocode]]**
+    * **[[text|GoogleMapPlotter.text]]**
     * **[[grid|GoogleMapPlotter.grid]]**
     * **[[marker|GoogleMapPlotter.marker]]**
     * **[[directions|GoogleMapPlotter.directions]]**
