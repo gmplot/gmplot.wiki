@@ -35,4 +35,6 @@ gmap.text(37.768442, -122.441472, 'Buena Vista Park', color='green')
 gmap.draw('map.html')
 ```
 
-<!-- image: GoogleMapPlotter.text.png -->
+
+
+![image](./GoogleMapPlotter.text.png)
