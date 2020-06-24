@@ -32,6 +32,9 @@ Display a marker.
     * **info_window** (*str*) – HTML content to be displayed in a pop-up [info window](https://developers.google.com/maps/documentation/javascript/infowindows).
 
 
+    * **draggable** (*bool*) – Whether or not the marker is [draggable](https://developers.google.com/maps/documentation/javascript/markers#draggable).
+
+
 Usage:
 
 ```python
