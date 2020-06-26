@@ -30,7 +30,7 @@ apikey = '' # (your API key here)
 gmap = gmplot.GoogleMapPlotter(37.766956, -122.438481, 13, apikey=apikey)
 
 gmap.text(37.793575, -122.464334, 'Presidio')
-gmap.text(37.768442, -122.441472, 'Buena Vista Park', color='green')
+gmap.text(37.766942, -122.441472, 'Buena Vista Park', color='blue')
 
 gmap.draw('map.html')
 ```

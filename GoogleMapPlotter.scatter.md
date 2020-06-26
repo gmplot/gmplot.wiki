@@ -67,6 +67,7 @@ gmap.scatter(
     *attractions,
     color=['red', 'orange', 'yellow', 'green', 'blue', 'purple'],
     s=60,
+    ew=2,
     marker=[True, True, False, True, False, False],
     symbol=[None, None, 'o', None, 'x', '+'],
     title=['First', 'Second', None, 'Third', None, None],
