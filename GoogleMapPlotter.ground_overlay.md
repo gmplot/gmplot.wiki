@@ -35,4 +35,4 @@ gmap.draw("map.html")
 
 
 
-![image](./GoogleMapPlotter.ground_overlay.png)
+[[./GoogleMapPlotter.ground_overlay.png | width = 100000px]]

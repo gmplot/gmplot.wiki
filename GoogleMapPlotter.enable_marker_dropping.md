@@ -38,4 +38,4 @@ gmap.draw('map.html')
 
 
 
-[[https://github.com/gmplot/gmplot/wiki/GoogleMapPlotter.enable_marker_dropping.gif | width = 10000px]]
+[[./GoogleMapPlotter.enable_marker_dropping.gif | width = 100000px]]

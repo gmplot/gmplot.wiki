@@ -63,4 +63,4 @@ gmap.draw('map.html')
 
 
 
-![image](./GoogleMapPlotter.polygon.png)
+[[./GoogleMapPlotter.polygon.png | width = 100000px]]

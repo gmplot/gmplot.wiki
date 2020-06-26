@@ -52,4 +52,4 @@ gmap.draw('map.html')
 
 
 
-![image](./GoogleMapPlotter.plot.png)
+[[./GoogleMapPlotter.plot.png | width = 100000px]]

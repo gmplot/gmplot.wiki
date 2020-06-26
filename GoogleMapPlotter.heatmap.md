@@ -71,4 +71,4 @@ gmap.draw('map.html')
 
 
 
-![image](./GoogleMapPlotter.heatmap.png)
+[[./GoogleMapPlotter.heatmap.png | width = 100000px]]

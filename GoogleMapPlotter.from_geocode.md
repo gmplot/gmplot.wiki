@@ -38,4 +38,4 @@ gmap.draw("map.html")
 
 
 
-![image](./GoogleMapPlotter.from_geocode.png)
+[[./GoogleMapPlotter.from_geocode.png | width = 100000px]]

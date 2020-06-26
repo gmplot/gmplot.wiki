@@ -53,7 +53,7 @@ gmap.draw("map.html")
 
 
 
-![image](./GoogleMapPlotter.png)
+[[./GoogleMapPlotter.png | width = 100000px]]
 
 Further customization and [styling](https://developers.google.com/maps/documentation/javascript/styling):
 
@@ -83,4 +83,4 @@ gmplot.GoogleMapPlotter(
 
 
 
-![image](./GoogleMapPlotter_Styled.png)
+[[./GoogleMapPlotter_Styled.png | width = 100000px]]

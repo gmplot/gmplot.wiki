@@ -54,4 +54,4 @@ gmap.draw('map.html')
 
 
 
-![image](./GoogleMapPlotter.circle.png)
+[[./GoogleMapPlotter.circle.png | width = 100000px]]

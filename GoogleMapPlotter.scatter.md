@@ -78,4 +78,4 @@ gmap.draw('map.html')
 
 
 
-![image](./GoogleMapPlotter.scatter.png)
+[[./GoogleMapPlotter.scatter.png | width = 100000px]]

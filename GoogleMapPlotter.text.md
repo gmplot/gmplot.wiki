@@ -37,4 +37,4 @@ gmap.draw('map.html')
 
 
 
-![image](./GoogleMapPlotter.text.png)
+[[./GoogleMapPlotter.text.png | width = 100000px]]
