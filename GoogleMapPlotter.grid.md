@@ -8,22 +8,22 @@ Plot a grid.
 * **Parameters**
 
     
-    * **lat_start** (*float*) – Starting latitude of the grid.
+    * **lat_start** `float` – Starting latitude of the grid.
 
 
-    * **lat_end** (*float*) – Ending latitude of the grid.
+    * **lat_end** `float` – Ending latitude of the grid.
 
 
-    * **lat_increment** (*float*) – Distance between latitudinal divisions.
+    * **lat_increment** `float` – Distance between latitudinal divisions.
 
 
-    * **lng_start** (*float*) – Starting longitude of the grid.
+    * **lng_start** `float` – Starting longitude of the grid.
 
 
-    * **lng_end** (*float*) – Ending longitude of the grid.
+    * **lng_end** `float` – Ending longitude of the grid.
 
 
-    * **lng_increment** (*float*) – Distance between longitudinal divisions.
+    * **lng_increment** `float` – Distance between longitudinal divisions.
 
 
 Usage:

@@ -8,32 +8,32 @@ Plot a circle.
 * **Parameters**
 
     
-    * **lats** (*float*) – Latitude of the center of the circle.
+    * **lats** `float` – Latitude of the center of the circle.
 
 
-    * **lngs** (*float*) – Longitude of the center of the circle.
+    * **lngs** `float` – Longitude of the center of the circle.
 
 
-    * **radius** (*int*) – Radius of the circle, in meters.
+    * **radius** `int` – Radius of the circle, in meters.
 
 
 * **Optional Parameters**
 
     
-    * **edge_alpha/ea** (*float*) – Opacity of the circle’s edge, ranging from 0 to 1. Defaults to 1.0.
+    * **edge_alpha/ea** `float` – Opacity of the circle’s edge, ranging from 0 to 1. Defaults to 1.0.
 
 
-    * **edge_width/ew** (*int*) – Width of the circle’s edge, in pixels. Defaults to 1.
+    * **edge_width/ew** `int` – Width of the circle’s edge, in pixels. Defaults to 1.
 
 
-    * **face_alpha/alpha** (*float*) – Opacity of the circle’s face, ranging from 0 to 1. Defaults to 0.5.
+    * **face_alpha/alpha** `float` – Opacity of the circle’s face, ranging from 0 to 1. Defaults to 0.5.
 
 
-    * **color/c/face_color/fc** (*str*) – Color of the circle’s face.
+    * **color/c/face_color/fc** `str` – Color of the circle’s face.
     Can be hex (‘#00FFFF’), named (‘cyan’), or matplotlib-like (‘c’). Defaults to black.
 
 
-    * **color/c/edge_color/ec** (*str*) – Color of the circle’s edge.
+    * **color/c/edge_color/ec** `str` – Color of the circle’s edge.
     Can be hex (‘#00FFFF’), named (‘cyan’), or matplotlib-like (‘c’). Defaults to black.
 
 

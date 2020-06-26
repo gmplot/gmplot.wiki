@@ -10,19 +10,19 @@ Requires [Directions API](https://console.cloud.google.com/marketplace/details/g
 * **Parameters**
 
     
-    * **origin** (*(**float**, **float**)*) – Origin, in latitude/longitude.
+    * **origin** `(float, float)` – Origin, in latitude/longitude.
 
 
-    * **destination** (*(**float**, **float**)*) – Destination, in latitude/longitude.
+    * **destination** `(float, float)` – Destination, in latitude/longitude.
 
 
 * **Optional Parameters**
 
     
-    * **travel_mode** (*str*) – [Travel mode](https://developers.google.com/maps/documentation/javascript/directions#TravelModes). Defaults to ‘DRIVING’.
+    * **travel_mode** `str` – [Travel mode](https://developers.google.com/maps/documentation/javascript/directions#TravelModes). Defaults to ‘DRIVING’.
 
 
-    * **waypoints** (*list of (**float**, **float**)*) – Waypoints to pass through.
+    * **waypoints** `[(float, float)]` – Waypoints to pass through.
 
 
 Usage:

@@ -8,10 +8,10 @@ Plot a heatmap.
 * **Parameters**
 
     
-    * **lats** (*list of float*) – Latitudes.
+    * **lats** `[float]` – Latitudes.
 
 
-    * **lngs** (*list of float*) – Longitudes.
+    * **lngs** `[float]` – Longitudes.
 
 
 * **Optional Parameters**
@@ -20,26 +20,26 @@ Plot a heatmap.
     * **threshold** – (Deprecated; use max_intensity instead.)
 
 
-    * **radius** (*int*) – Radius of influence for each data point, in pixels. Defaults to 10.
+    * **radius** `int` – Radius of influence for each data point, in pixels. Defaults to 10.
 
 
-    * **gradient** (*list of (**int**, **int**, **int**, **float**)*) – Color gradient of the heatmap, as a list of [RGBA](https://www.w3.org/TR/css-color-3/#rgba-color) colors.
+    * **gradient** `[(int, int, int, float)]` – Color gradient of the heatmap, as a list of [RGBA](https://www.w3.org/TR/css-color-3/#rgba-color) colors.
     The color order defines the gradient moving towards the center of a point.
 
 
-    * **opacity** (*float*) – Opacity of the heatmap, ranging from 0 to 1. Defaults to 0.6.
+    * **opacity** `float` – Opacity of the heatmap, ranging from 0 to 1. Defaults to 0.6.
 
 
-    * **max_intensity** (*int*) – Maximum intensity of the heatmap. Defaults to 1.
+    * **max_intensity** `int` – Maximum intensity of the heatmap. Defaults to 1.
 
 
-    * **dissipating** (*bool*) – True to dissipate the heatmap on zooming, False to disable dissipation.
+    * **dissipating** `bool` – True to dissipate the heatmap on zooming, False to disable dissipation.
 
 
-    * **precision** (*int*) – Number of digits after the decimal to round to for lat/lng values. Defaults to 6.
+    * **precision** `int` – Number of digits after the decimal to round to for lat/lng values. Defaults to 6.
 
 
-    * **weights** (*list of float*) – List of weights corresponding to each data point. Each point has a weight
+    * **weights** `[float]` – List of weights corresponding to each data point. Each point has a weight
     of 1 by default. Specifying a weight of N is equivalent to plotting the same point N times.
 
 

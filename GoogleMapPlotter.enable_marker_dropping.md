@@ -11,19 +11,19 @@ Note: Calling this function multiple times will just overwrite the existing drop
 
 * **Parameters**
 
-    **color** (*str*) – Color of the markers to be dropped.
+    **color** `str` – Color of the markers to be dropped.
 
 
 * **Optional Parameters**
 
     
-    * **title** (*str*) – Hover-over title of the markers to be dropped.
+    * **title** `str` – Hover-over title of the markers to be dropped.
 
 
-    * **label** (*str*) – Label displayed on the markers to be dropped.
+    * **label** `str` – Label displayed on the markers to be dropped.
 
 
-    * **draggable** (*bool*) – Whether or not the markers to be dropped are [draggable](https://developers.google.com/maps/documentation/javascript/markers#draggable).
+    * **draggable** `bool` – Whether or not the markers to be dropped are [draggable](https://developers.google.com/maps/documentation/javascript/markers#draggable).
 
 
 Usage:

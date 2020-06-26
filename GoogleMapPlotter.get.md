@@ -7,13 +7,10 @@ Return the HTML map as a string.
 
 * **Returns**
 
-    HTML map.
+    `str` – HTML map.
 
 
 
-* **Return type**
-
-    str
 
 
 Usage:
@@ -25,7 +22,7 @@ gmap = gmplot.GoogleMapPlotter(37.766956, -122.438481, 13, apikey=apikey)
 print(gmap.get())
 ```
 
-```python
+```html
 -> <html>
    <head>
    <meta name="viewport" content="initial-scale=1.0, user-scalable=no" />

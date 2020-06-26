@@ -8,43 +8,43 @@ Plot a collection of points.
 * **Parameters**
 
     
-    * **lats** (*list of float*) – Latitudes.
+    * **lats** `[float]` – Latitudes.
 
 
-    * **lngs** (*list of float*) – Longitudes.
+    * **lngs** `[float]` – Longitudes.
 
 
 * **Optional Parameters**
 
     
-    * **color/c/edge_color/ec** (*str* or *list of str*) – Color of each point. Can be hex (‘#00FFFF’), named (‘cyan’), or matplotlib-like (‘c’). Defaults to black.
+    * **color/c/edge_color/ec** `str` or `[str]` – Color of each point. Can be hex (‘#00FFFF’), named (‘cyan’), or matplotlib-like (‘c’). Defaults to black.
 
 
-    * **size/s** (*int* or *list of int*) – Size of each point, in meters (symbols only). Defaults to 40.
+    * **size/s** `int` or `[int]` – Size of each point, in meters (symbols only). Defaults to 40.
 
 
-    * **marker** (*bool* or *list of bool*) – True to plot points as markers, False to plot them as symbols. Defaults to True.
+    * **marker** `bool` or `[bool]` – True to plot points as markers, False to plot them as symbols. Defaults to True.
 
 
-    * **symbol** (*str* or *list of str*) – Shape of each point, as ‘o’, ‘x’, or ‘+’ (symbols only). Defaults to ‘o’.
+    * **symbol** `str` or `[str]` – Shape of each point, as ‘o’, ‘x’, or ‘+’ (symbols only). Defaults to ‘o’.
 
 
-    * **title** (*str* or *list of str*) – Hover-over title of each point (markers only).
+    * **title** `str` or `[str]` – Hover-over title of each point (markers only).
 
 
-    * **label** (*str* or *list of str*) – Label displayed on each point (markers only).
+    * **label** `str` or `[str]` – Label displayed on each point (markers only).
 
 
-    * **precision** (*int* or *list of int*) – Number of digits after the decimal to round to for lat/lng values. Defaults to 6.
+    * **precision** `int` or `[int]` – Number of digits after the decimal to round to for lat/lng values. Defaults to 6.
 
 
-    * **alpha/face_alpha/fa** (*float* or *list of float*) – Opacity of each point’s face, ranging from 0 to 1 (symbols only). Defaults to 0.3.
+    * **alpha/face_alpha/fa** `float` or `[float]` – Opacity of each point’s face, ranging from 0 to 1 (symbols only). Defaults to 0.3.
 
 
-    * **alpha/edge_alpha/ea** (*float* or *list of float*) – Opacity of each point’s edge, ranging from 0 to 1 (symbols only). Defaults to 1.0.
+    * **alpha/edge_alpha/ea** `float` or `[float]` – Opacity of each point’s edge, ranging from 0 to 1 (symbols only). Defaults to 1.0.
 
 
-    * **edge_width/ew** (*int* or *list of int*) – Width of each point’s edge, in pixels (symbols only). Defaults to 1.
+    * **edge_width/ew** `int` or `[int]` – Width of each point’s edge, in pixels (symbols only). Defaults to 1.
 
 
 Usage:

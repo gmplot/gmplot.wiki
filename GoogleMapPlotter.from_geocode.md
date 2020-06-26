@@ -9,22 +9,22 @@ Requires [Geocoding API](https://console.cloud.google.com/marketplace/details/go
 
 * **Parameters**
 
-    **location** (*str*) – Location or address of interest, as a human-readable string.
+    **location** `str` – Location or address of interest, as a human-readable string.
 
 
 * **Optional Parameters**
 
     
-    * **zoom** (*int*) – [Zoom level](https://developers.google.com/maps/documentation/javascript/tutorial#zoom-levels), where 0 is fully zoomed out. Defaults to 13.
+    * **zoom** `int` – [Zoom level](https://developers.google.com/maps/documentation/javascript/tutorial#zoom-levels), where 0 is fully zoomed out. Defaults to 13.
 
 
-    * **apikey** (*str*) – Google Maps [API key](https://developers.google.com/maps/documentation/javascript/get-api-key).
+    * **apikey** `str` – Google Maps [API key](https://developers.google.com/maps/documentation/javascript/get-api-key).
 
 
 
 * **Returns**
 
-    `GoogleMapPlotter` object.
+    `GoogleMapPlotter`
 
 
 Usage:

@@ -9,24 +9,21 @@ Requires [Geocoding API](https://console.cloud.google.com/marketplace/details/go
 
 * **Parameters**
 
-    **location** (*str*) – Location or address of interest, as a human-readable string.
+    **location** `str` – Location or address of interest, as a human-readable string.
 
 
 * **Optional Parameters**
 
-    **apikey** (*str*) – Google Maps [API key](https://developers.google.com/maps/documentation/javascript/get-api-key).
+    **apikey** `str` – Google Maps [API key](https://developers.google.com/maps/documentation/javascript/get-api-key).
 
 
 
 * **Returns**
 
-    Latitude/longitude coordinates of the given
+    `(float, float)` – Latitude/longitude coordinates of the given location string.
 
 
 
-* **Return type**
-
-    (float, float)
 
 
 Usage:
@@ -36,6 +33,8 @@ import gmplot
 apikey = '' # (your API key here)
 location = gmplot.GoogleMapPlotter.geocode('Versailles, France', apikey=apikey)
 print(location)
+```
 
+```python
 -> (48.801408, 2.130122)
 ```

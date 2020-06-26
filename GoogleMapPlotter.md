@@ -8,37 +8,37 @@ Plotter that draws on a Google Map.
 * **Parameters**
 
     
-    * **lat** (*float*) – Latitude of the center of the map.
+    * **lat** `float` – Latitude of the center of the map.
 
 
-    * **lng** (*float*) – Longitude of the center of the map.
+    * **lng** `float` – Longitude of the center of the map.
 
 
-    * **zoom** (*int*) – [Zoom level](https://developers.google.com/maps/documentation/javascript/tutorial#zoom-levels), where 0 is fully zoomed out.
+    * **zoom** `int` – [Zoom level](https://developers.google.com/maps/documentation/javascript/tutorial#zoom-levels), where 0 is fully zoomed out.
 
 
 * **Optional Parameters**
 
     
-    * **map_type** (*str*) – [Map type](https://developers.google.com/maps/documentation/javascript/maptypes).
+    * **map_type** `str` – [Map type](https://developers.google.com/maps/documentation/javascript/maptypes).
 
 
-    * **apikey** (*str*) – Google Maps [API key](https://developers.google.com/maps/documentation/javascript/get-api-key).
+    * **apikey** `str` – Google Maps [API key](https://developers.google.com/maps/documentation/javascript/get-api-key).
 
 
-    * **title** (*str*) – Title of the HTML file (as it appears in the browser tab).
+    * **title** `str` – Title of the HTML file (as it appears in the browser tab).
 
 
-    * **map_styles** (*list of dicts*) – [Map styles](https://developers.google.com/maps/documentation/javascript/style-reference). Requires [Maps JavaScript API](https://console.cloud.google.com/marketplace/details/google/maps-backend.googleapis.com).
+    * **map_styles** `[dict]` – [Map styles](https://developers.google.com/maps/documentation/javascript/style-reference). Requires [Maps JavaScript API](https://console.cloud.google.com/marketplace/details/google/maps-backend.googleapis.com).
 
 
-    * **tilt** (*int*) – [Tilt](https://developers.google.com/maps/documentation/javascript/reference/map#MapOptions.tilt) of the map upon zooming in.
+    * **tilt** `int` – [Tilt](https://developers.google.com/maps/documentation/javascript/reference/map#MapOptions.tilt) of the map upon zooming in.
 
 
-    * **scale_control** (*bool*) – Whether or not to display the [scale control](https://developers.google.com/maps/documentation/javascript/reference/map#MapOptions.scaleControl). Defaults to False.
+    * **scale_control** `bool` – Whether or not to display the [scale control](https://developers.google.com/maps/documentation/javascript/reference/map#MapOptions.scaleControl). Defaults to False.
 
 
-    * **fit_bounds** (*dict*) – Fit the map to contain the given bounds, as a dict of the form
+    * **fit_bounds** `dict` – Fit the map to contain the given bounds, as a dict of the form
     `{'north':, 'south':, 'east':, 'west':}`.
 
 

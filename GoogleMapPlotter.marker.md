@@ -8,31 +8,31 @@ Display a marker.
 * **Parameters**
 
     
-    * **lat** (*float*) – Latitude of the marker.
+    * **lat** `float` – Latitude of the marker.
 
 
-    * **lng** (*float*) – Longitude of the marker.
+    * **lng** `float` – Longitude of the marker.
 
 
 * **Optional Parameters**
 
     
-    * **color/c** (*str*) – Marker color. Can be hex (‘#00FFFF’), named (‘cyan’), or matplotlib-like (‘c’). Defaults to red.
+    * **color/c** `str` – Marker color. Can be hex (‘#00FFFF’), named (‘cyan’), or matplotlib-like (‘c’). Defaults to red.
 
 
-    * **title** (*str*) – Hover-over title of the marker.
+    * **title** `str` – Hover-over title of the marker.
 
 
-    * **precision** (*int*) – Number of digits after the decimal to round to for lat/lng values. Defaults to 6.
+    * **precision** `int` – Number of digits after the decimal to round to for lat/lng values. Defaults to 6.
 
 
-    * **label** (*str*) – Label displayed on the marker.
+    * **label** `str` – Label displayed on the marker.
 
 
-    * **info_window** (*str*) – HTML content to be displayed in a pop-up [info window](https://developers.google.com/maps/documentation/javascript/infowindows).
+    * **info_window** `str` – HTML content to be displayed in a pop-up [info window](https://developers.google.com/maps/documentation/javascript/infowindows).
 
 
-    * **draggable** (*bool*) – Whether or not the marker is [draggable](https://developers.google.com/maps/documentation/javascript/markers#draggable).
+    * **draggable** `bool` – Whether or not the marker is [draggable](https://developers.google.com/maps/documentation/javascript/markers#draggable).
 
 
 Usage:

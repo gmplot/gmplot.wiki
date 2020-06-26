@@ -8,18 +8,18 @@ Write a text label.
 * **Parameters**
 
     
-    * **lat** (*float*) – Latitude of the text label.
+    * **lat** `float` – Latitude of the text label.
 
 
-    * **lng** (*float*) – Longitude of the text label.
+    * **lng** `float` – Longitude of the text label.
 
 
-    * **text** (*str*) – Text to display.
+    * **text** `str` – Text to display.
 
 
 * **Optional Parameters**
 
-    **color/c** (*str*) – Text color. Can be hex (‘#00FFFF’), named (‘cyan’), or matplotlib-like (‘c’). Defaults to black.
+    **color/c** `str` – Text color. Can be hex (‘#00FFFF’), named (‘cyan’), or matplotlib-like (‘c’). Defaults to black.
 
 
 Usage:

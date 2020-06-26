@@ -8,15 +8,15 @@ Overlay an image from a given URL onto the map.
 * **Parameters**
 
     
-    * **url** (*str*) – URL of image to overlay.
+    * **url** `str` – URL of image to overlay.
 
 
-    * **bounds** (*dict*) – Image bounds, as a dict of the form `{'north':, 'south':, 'east':, 'west':}`.
+    * **bounds** `dict` – Image bounds, as a dict of the form `{'north':, 'south':, 'east':, 'west':}`.
 
 
 * **Optional Parameters**
 
-    **opacity** (*float*) – Opacity of the overlay, ranging from 0 to 1. Defaults to 1.0.
+    **opacity** `float` – Opacity of the overlay, ranging from 0 to 1. Defaults to 1.0.
 
 
 Usage:

@@ -7,7 +7,7 @@ Draw the HTML map to a file.
 
 * **Parameters**
 
-    **file** (*str*) – File to write to, as a file path.
+    **file** `str` – File to write to, as a file path.
 
 
 Usage:
