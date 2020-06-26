@@ -37,4 +37,4 @@ gmap.draw('map.html')
 
 
 
-[[./GoogleMapPlotter.text.png | width = 100000px]]
+[[https://github.com/gmplot/gmplot/wiki//GoogleMapPlotter.text.png | width = 100000px]]

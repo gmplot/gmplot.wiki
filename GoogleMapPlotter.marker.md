@@ -51,4 +51,4 @@ gmap.draw('map.html')
 
 
 
-[[./GoogleMapPlotter.marker.png | width = 100000px]]
+[[https://github.com/gmplot/gmplot/wiki//GoogleMapPlotter.marker.png | width = 100000px]]

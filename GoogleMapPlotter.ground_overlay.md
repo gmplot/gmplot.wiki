@@ -35,4 +35,4 @@ gmap.draw("map.html")
 
 
 
-[[./GoogleMapPlotter.ground_overlay.png | width = 100000px]]
+[[https://github.com/gmplot/gmplot/wiki//GoogleMapPlotter.ground_overlay.png | width = 100000px]]

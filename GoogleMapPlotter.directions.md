@@ -46,4 +46,4 @@ gmap.draw('map.html')
 
 
 
-[[./GoogleMapPlotter.directions.png | width = 100000px]]
+[[https://github.com/gmplot/gmplot/wiki//GoogleMapPlotter.directions.png | width = 100000px]]

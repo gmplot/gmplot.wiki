@@ -38,4 +38,4 @@ gmap.draw('map.html')
 
 
 
-[[./GoogleMapPlotter.grid.png | width = 100000px]]
+[[https://github.com/gmplot/gmplot/wiki//GoogleMapPlotter.grid.png | width = 100000px]]
